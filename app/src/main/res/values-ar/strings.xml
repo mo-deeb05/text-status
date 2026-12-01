@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Text Status</string>
+    <string name="hint">اكتب نصك هنا…</string>
+    <string name="tab_text">النص</string>
+    <string name="tab_bg">الخلفية</string>
+    <string name="tab_color">لون النص</string>
+    <string name="tab_font">الخط</string>
+    <string name="tab_style">التنسيق</string>
+    <string name="save">حفظ</string>
+    <string name="share">مشاركة</string>
+    <string name="saved">تم الحفظ في المعرض</string>
+    <string name="save_failed">تعذر حفظ الصورة</string>
+    <string name="need_text">اكتب نصًا أولًا</string>
+    <string name="perm_denied">نحتاج إذن التخزين للحفظ</string>
+    <string name="gradient">تدرج لوني</string>
+    <string name="random">ألوان عشوائية</string>
+    <string name="custom">لون مخصص</string>
+    <string name="favorites">المفضلة</string>
+    <string name="suggested">ألوان واضحة على هذه الخلفية</string>
+    <string name="size">حجم الخط</string>
+    <string name="spacing">المسافة بين الأسطر</string>
+    <string name="weight">وزن الخط</string>
+    <string name="left">يسار</string>
+    <string name="center">وسط</string>
+    <string name="right">يمين</string>
+    <string name="reset">إعادة ضبط التصميم</string>
+    <string name="undo">تراجع</string>
+    <string name="redo">إعادة</string>
+    <string name="history">التصاميم</string>
+    <string name="history_empty">لا توجد تصاميم محفوظة بعد. تُضاف التصاميم عند الحفظ أو المشاركة.</string>
+    <string name="cat_all">الكل</string>
+    <string name="cat_classic">كلاسيكي</string>
+    <string name="cat_modern">حديث</string>
+    <string name="cat_literary">أدبي</string>
+    <string name="cat_bold">عريض</string>
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="hue">الدرجة</string>
+    <string name="sat">التشبع</string>
+    <string name="bright">السطوع</string>
+    <string name="sample">أبجد Abc ✨</string>
+    <string name="initial_text">اكتب هنا… Type here ✨</string>
+    <string name="share_title">مشاركة الصورة</string>
+    <string name="close">إغلاق</string>
+</resources>

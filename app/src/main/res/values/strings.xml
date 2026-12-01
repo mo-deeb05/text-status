@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Text Status</string>
+    <string name="hint">Type your text…</string>
+    <string name="tab_text">Text</string>
+    <string name="tab_bg">Background</string>
+    <string name="tab_color">Text color</string>
+    <string name="tab_font">Font</string>
+    <string name="tab_style">Layout</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+    <string name="saved">Saved to gallery</string>
+    <string name="save_failed">Could not save the image</string>
+    <string name="need_text">Write some text first</string>
+    <string name="perm_denied">Storage permission is needed to save</string>
+    <string name="gradient">Gradient</string>
+    <string name="random">Random colors</string>
+    <string name="custom">Custom</string>
+    <string name="favorites">Favorites</string>
+    <string name="suggested">Readable on this background</string>
+    <string name="size">Font size</string>
+    <string name="spacing">Line spacing</string>
+    <string name="weight">Font weight</string>
+    <string name="left">Left</string>
+    <string name="center">Center</string>
+    <string name="right">Right</string>
+    <string name="reset">Reset design</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="history">Designs</string>
+    <string name="history_empty">No saved designs yet. Designs are added when you save or share.</string>
+    <string name="cat_all">All</string>
+    <string name="cat_classic">Classic</string>
+    <string name="cat_modern">Modern</string>
+    <string name="cat_literary">Literary</string>
+    <string name="cat_bold">Bold</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="hue">Hue</string>
+    <string name="sat">Saturation</string>
+    <string name="bright">Brightness</string>
+    <string name="sample">أبجد Abc ✨</string>
+    <string name="initial_text">اكتب هنا… Type here ✨</string>
+    <string name="share_title">Share image</string>
+    <string name="close">Close</string>
+</resources>
